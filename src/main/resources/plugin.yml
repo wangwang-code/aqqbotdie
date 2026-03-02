@@ -1,0 +1,7 @@
+name: aqqbotdie
+version: '1.0'
+main: wangwng34.aqqbotdie.Aqqbotdie
+api-version: '1.21'
+authors: [ wangwng-code ]
+description: 玩家死亡消息转发到qq群
+depend: [AQQBot]
